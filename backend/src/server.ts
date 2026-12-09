@@ -28,8 +28,8 @@ const isMainModule = process.argv[1]
 if (isMainModule) {
   const port = Number(process.env.PORT || 4000);
   createApp().then(({ app, db }) => {
-    app.listen(port, () => {
-      console.log(`RESQ AI Backend listening on http://localhost:${port}/api (db=${db.driverName})`);
+    app.listen(port, "0.0.0.0", () => {
+      console.log(`RESQ AI Backend listening on http://0.0.0.0:${port}/api (db=${db.driverName})`);
     });
   });
 }
