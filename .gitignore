@@ -1,0 +1,26 @@
+# Environment secrets & local databases
+.env
+*.env
+!.env.example
+*.db
+*.db-journal
+*.sqlite
+
+# Node / Web / Backend artifacts
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+npm-debug.log*
+
+# Android / Gradle / IDE artifacts
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+.DS_Store
+captures/
+*.apk
+*.aab

@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: "Plus Jakarta Sans", Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-[#FAFAFC] text-slate-900 dark:bg-[#050508] dark:text-white transition-colors duration-300;
+  }
+}
+
+/* Sleek Story / Accent Gradient Helpers */
+.resq-gradient {
+  background: linear-gradient(135deg, #6366f1 0%, #ec4899 52%, #3b82f6 100%);
+}
+
+.resq-gradient-text {
+  background: linear-gradient(135deg, #818cf8 0%, #f472b6 50%, #38bdf8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.resq-card {
+  @apply bg-white/90 dark:bg-[#0D0E14]/90 backdrop-blur-xl border border-slate-200/80 dark:border-white/[0.08] rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] dark:shadow-[0_8px_30px_rgb(0,0,0,0.45)] transition-all duration-200;
+}
+
+.resq-card-interactive {
+  @apply resq-card hover:-translate-y-0.5 hover:shadow-[0_14px_34px_rgb(99,102,241,0.12)] dark:hover:border-white/20 active:scale-[0.985] cursor-pointer;
+}
+
+/* Shimmer skeleton */
+.resq-skeleton {
+  @apply relative overflow-hidden bg-slate-200/80 dark:bg-white/[0.06] rounded-xl;
+}
+.resq-skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.22), transparent);
+  animation: shimmer 1.4s infinite;
+}
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 dark:bg-white/15 rounded-full;
+}

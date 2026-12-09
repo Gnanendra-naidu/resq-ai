@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.ResqAI" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/resq_navy_bg</item>
+        <item name="android:statusBarColor">@color/resq_navy_bg</item>
+        <item name="android:navigationBarColor">@color/resq_navy_bg</item>
+    </style>
+</resources>
