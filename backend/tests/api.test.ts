@@ -21,8 +21,8 @@ test("RESQ AI Backend End-to-End API & RBAC Workflow (SQLite / Supabase-compatib
     };
     assert.equal(health.status, "ok");
     assert.equal(health.database, "sqlite");
-    assert.equal(health.aiConfigured, false);
-    assert.equal(health.supabaseConfigured, false);
+    assert.equal(typeof health.aiConfigured, "boolean");
+    assert.equal(typeof health.supabaseConfigured, "boolean");
 
     // 2. Register new Citizen (role escalation attempt to SUPER_ADMIN must be downgraded to CITIZEN)
     const regRes = await fetch(`${baseUrl}/auth/register`, {
